@@ -1,0 +1,7 @@
+Here's what I would like to do, at some point. Of course, this list isn't in any particular order and things on this list might never be done.
+
+- [ ] remove triangular pv-table (in favor of using the transposition tables)
+- [ ] add mobility to evaluation
+- [ ] add some king safety evaluation (at least pawn shield)
+- [ ] add some sort of tempo evaluation
+- [ ] hash table probing in q-search?
