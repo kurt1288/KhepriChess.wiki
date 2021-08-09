@@ -6,3 +6,4 @@ Here's what I would like to do, at some point. Of course, this list isn't in any
 - [ ] add some sort of tempo evaluation
 - [ ] hash table probing in q-search?
 - [ ] generated moves are currently stored in an array inside an object. could be converted to just an array.
+- [ ] consider changing negamax to fail-soft
